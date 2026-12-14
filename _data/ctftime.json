@@ -5,16 +5,25 @@
     "country": "VN",
     "url": "https://ctftime.org/team/410831",
     "rating_year": 2026,
-    "rating_place": 452,
-    "country_place": 44,
+    "rating_place": 472,
+    "country_place": 45,
     "rating_points": 185.122,
-    "event_count": 26,
+    "event_count": 27,
     "best_place": 16
   },
   "years": [
     2026
   ],
   "events": [
+    {
+      "id": 3367,
+      "title": "niteCTF 2026",
+      "date": "2026-12-11",
+      "year": 2026,
+      "place": 826,
+      "points": "50",
+      "url": "https://ctftime.org/event/3367"
+    },
     {
       "id": 3340,
       "title": "HITCON CTF 2026",
@@ -250,5 +259,5 @@
       "url": "https://ctftime.org/event/3133"
     }
   ],
-  "updated_at": "2026-12-07T11:35:35+00:00"
+  "updated_at": "2026-12-14T17:28:21+00:00"
 }
